@@ -3,7 +3,7 @@ module github.com/TakatoHano/terraform-provider-mysql
 require (
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.7
 	github.com/aws/aws-sdk-go-v2/service/ssm v1.84.3
 	github.com/go-sql-driver/mysql v1.11.0
